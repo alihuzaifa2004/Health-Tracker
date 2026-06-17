@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "+V7cxDSXbsHR6+qeKJ3WPcNzEL74AmOMWorbEIGfmmc=",
+  "Source": "HealthTracker.API",
+  "BasePath": "_content/HealthTracker.API",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}

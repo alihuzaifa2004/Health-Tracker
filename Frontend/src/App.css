@@ -1,0 +1,160 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700&family=DM+Sans:wght@400;500&display=swap');
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  background: #0f1117;
+  color: #e2e8f0;
+  min-height: 100vh;
+}
+
+/* NAVBAR */
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 2rem;
+  background: #161b27;
+  border-bottom: 1px solid #1e2535;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+.nav-brand {
+  font-family: 'Outfit', sans-serif;
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: #fff;
+}
+.nav-links { display: flex; gap: 0.5rem; }
+.nav-links button {
+  background: transparent;
+  border: 1px solid #2a3344;
+  color: #94a3b8;
+  padding: 0.5rem 1.2rem;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  font-family: 'DM Sans', sans-serif;
+  transition: all 0.2s;
+}
+.nav-links button:hover { background: #1e2535; color: #fff; }
+.nav-links button.active { background: #1e2535; color: #fff; border-color: #3b82f6; }
+
+/* MAIN */
+.main-content { max-width: 900px; margin: 0 auto; padding: 2rem 1rem; }
+
+/* DASHBOARD */
+.dashboard { display: flex; flex-direction: column; gap: 1.5rem; }
+.dashboard-header h1 {
+  font-family: 'Outfit', sans-serif;
+  font-size: 2rem;
+  font-weight: 700;
+}
+.dashboard-header p { color: #64748b; margin-top: 0.25rem; font-size: 0.9rem; }
+
+/* STAT CARD */
+.stat-card {
+  background: #161b27;
+  border-radius: 12px;
+  padding: 1.5rem;
+  border: 1px solid #1e2535;
+  flex: 1;
+}
+.cards-row { display: flex; gap: 1rem; }
+.stat-label { color: #94a3b8; font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 0.5rem; }
+.stat-value { font-family: 'Outfit', sans-serif; font-size: 2.5rem; font-weight: 700; margin-bottom: 1rem; }
+.stat-unit { font-size: 1rem; color: #64748b; font-weight: 400; }
+.progress-bar-bg { background: #1e2535; border-radius: 99px; height: 8px; margin-bottom: 0.5rem; }
+.progress-bar-fill { height: 8px; border-radius: 99px; transition: width 0.5s ease; }
+.progress-text { font-size: 0.8rem; color: #64748b; }
+
+/* BADGE */
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.4rem 1rem;
+  border-radius: 99px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  width: fit-content;
+}
+
+/* SECTION TITLE */
+.section-title {
+  font-family: 'Outfit', sans-serif;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #e2e8f0;
+  border-bottom: 1px solid #1e2535;
+  padding-bottom: 0.5rem;
+  margin-top: 0.5rem;
+}
+
+/* FORM */
+.add-form { display: flex; flex-wrap: wrap; gap: 1rem; align-items: flex-end; }
+.form-group { display: flex; flex-direction: column; gap: 0.4rem; flex: 1; min-width: 180px; }
+.form-group label { font-size: 0.85rem; color: #94a3b8; }
+.form-group input {
+  background: #1e2535;
+  border: 1px solid #2a3344;
+  border-radius: 8px;
+  padding: 0.6rem 0.9rem;
+  color: #e2e8f0;
+  font-size: 0.95rem;
+  font-family: 'DM Sans', sans-serif;
+  outline: none;
+  transition: border 0.2s;
+}
+.form-group input:focus { border-color: #3b82f6; }
+.add-form button {
+  background: #3b82f6;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 0.65rem 1.5rem;
+  font-size: 0.95rem;
+  font-family: 'Outfit', sans-serif;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+  height: 40px;
+  align-self: flex-end;
+}
+.add-form button:hover { background: #2563eb; }
+.add-form button:disabled { opacity: 0.5; cursor: not-allowed; }
+
+/* TABLE */
+.table-wrap { overflow-x: auto; }
+.history-table { width: 100%; border-collapse: collapse; font-size: 0.9rem; }
+.history-table th {
+  text-align: left;
+  padding: 0.7rem 1rem;
+  background: #1e2535;
+  color: #94a3b8;
+  font-weight: 600;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+}
+.history-table td { padding: 0.7rem 1rem; border-bottom: 1px solid #1e2535; }
+.row-green td { color: #e2e8f0; }
+.row-red td { color: #94a3b8; }
+.row-green:hover td, .row-red:hover td { background: #1e2535; }
+
+/* ERROR */
+.error-msg {
+  background: #ef444420;
+  border: 1px solid #ef4444;
+  color: #fca5a5;
+  padding: 0.75rem 1rem;
+  border-radius: 8px;
+  font-size: 0.9rem;
+}
+
+@media (max-width: 600px) {
+  .cards-row { flex-direction: column; }
+  .navbar { flex-direction: column; gap: 0.75rem; }
+  .stat-value { font-size: 1.8rem; }
+}
