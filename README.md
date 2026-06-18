@@ -125,3 +125,6 @@ The ERD shows `Users` 1..* -> logs (`CalorieLog`, `StepLog`, `WaterIntakeLog`). 
 | Water | 2500 ml |
 | Calories | 2000 kcal |
 | Steps | 10,000 |
+
+## 👨‍🎓 Author
+Ali Huzaifa , Arbaz Khan and his team
