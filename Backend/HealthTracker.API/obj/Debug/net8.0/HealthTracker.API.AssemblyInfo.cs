@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("HealthTracker.API")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+620ae16b70f4b7e8ad68ebed7ad337e110678bb2")]
 [assembly: System.Reflection.AssemblyProductAttribute("HealthTracker.API")]
 [assembly: System.Reflection.AssemblyTitleAttribute("HealthTracker.API")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

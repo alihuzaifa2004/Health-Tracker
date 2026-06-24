@@ -2990,11 +2990,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\asad\\Downloads\\HealthTracker\\Backend\\HealthTracker.API\\HealthTracker.API.csproj",
+      "projectUniqueName": "E:\\Health Tracker\\Health Tracker\\Backend\\HealthTracker.API\\HealthTracker.API.csproj",
       "projectName": "HealthTracker.API",
-      "projectPath": "C:\\Users\\asad\\Downloads\\HealthTracker\\Backend\\HealthTracker.API\\HealthTracker.API.csproj",
+      "projectPath": "E:\\Health Tracker\\Health Tracker\\Backend\\HealthTracker.API\\HealthTracker.API.csproj",
       "packagesPath": "C:\\Users\\asad\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\asad\\Downloads\\HealthTracker\\Backend\\HealthTracker.API\\obj\\",
+      "outputPath": "E:\\Health Tracker\\Health Tracker\\Backend\\HealthTracker.API\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\asad\\AppData\\Roaming\\NuGet\\NuGet.Config"
